@@ -887,7 +887,7 @@ body[data-page] .hero-banner__veil {
 .projects-section {
   position: relative;
   z-index: 3;
-  margin-top: 48px;
+  margin-top: 16px;
   padding: 0 0 80px;
 }
 
