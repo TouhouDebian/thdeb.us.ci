@@ -65,10 +65,16 @@
         <div class="profile-copy">
           <h1 class="username">THDeb (TouhouDebian)</h1>
           <p class="lead">${text("Welcome to THDeb's project repository website.", "欢迎来到 THDeb 的项目仓库网站。")}</p>
-          <p class="sublead">${text("Open-source projects and personal creations.", "开源项目与个人作品。")}</p>
+          <p class="sublead">${text("These are the social media links I use most often.", "以下是我常用的社交媒体链接。")}</p>
         </div>
       </div>
       <div class="contact-list">
+        <div class="contact-row">
+          <img class="contact-icon" src="./assets/img/gmail.png" alt="" width="128" height="128">
+          <div class="contact-main"><span class="contact-platform">Gmail</span>
+            <a class="link-line" href="mailto:touhoudebian@gmail.com">touhoudebian@gmail.com</a>
+          </div>
+        </div>
         <div class="contact-row">
           <img class="contact-icon" src="./assets/img/github.png" alt="" width="128" height="128">
           <div class="contact-main"><span class="contact-platform">GitHub</span>
