@@ -75,6 +75,18 @@
             <a class="link-line" href="${config.githubUrl}" target="_blank" rel="noopener noreferrer">github.com/TouhouDebian</a>
           </div>
         </div>
+        ${[
+          ["twitter", "X / Twitter", "https://x.com/touhoudebian", "x.com/touhoudebian"],
+          ["bilibili", "Bilibili", "https://space.bilibili.com/513026513", text("TouhouDebian", "幻想乡的Debian")],
+          ["youtube", "YouTube", "https://www.youtube.com/@touhoudebian", "youtube.com/@touhoudebian"],
+          ["qq", "QQ", "", "969764494"]
+        ].map(([icon, label, url, value]) => `
+          <div class="contact-row">
+            <img class="contact-icon" src="./assets/img/${icon}.${icon === "twitter" ? "svg" : "png"}" alt="" width="128" height="128">
+            <div class="contact-main"><span class="contact-platform">${label}</span>
+              ${url ? `<a class="link-line" href="${url}" target="_blank" rel="noopener noreferrer">${value}</a>` : `<span class="green-text">${value}</span>`}
+            </div>
+          </div>`).join("")}
       </div>`;
   }
 
