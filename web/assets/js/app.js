@@ -78,7 +78,7 @@
         ${[
           ["twitter", "X / Twitter", "https://x.com/touhoudebian", "x.com/touhoudebian"],
           ["bluesky", "Bluesky", "https://bsky.app/profile/touhoudebian.bsky.social", "touhoudebian.bsky.social"],
-          ["bilibili", "Bilibili", "https://space.bilibili.com/513026513", "uid:513026513"],
+          ["bilibili", "Bilibili", "https://space.bilibili.com/513026513", "space.bilibili.com/513026513"],
           ["youtube", "YouTube", "https://www.youtube.com/@touhoudebian", "youtube.com/@touhoudebian"]
         ].map(([icon, label, url, value]) => `
           <div class="contact-row">
