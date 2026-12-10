@@ -77,9 +77,9 @@
         </div>
         ${[
           ["twitter", "X / Twitter", "https://x.com/touhoudebian", "x.com/touhoudebian"],
-          ["bilibili", "Bilibili", "https://space.bilibili.com/513026513", text("TouhouDebian", "幻想乡的Debian")],
-          ["youtube", "YouTube", "https://www.youtube.com/@touhoudebian", "youtube.com/@touhoudebian"],
-          ["bluesky", "Bluesky", "https://bsky.app/profile/touhoudebian.bsky.social", "touhoudebian.bsky.social"]
+          ["bluesky", "Bluesky", "https://bsky.app/profile/touhoudebian.bsky.social", "touhoudebian.bsky.social"],
+          ["bilibili", "Bilibili", "https://space.bilibili.com/513026513", "uid:513026513"],
+          ["youtube", "YouTube", "https://www.youtube.com/@touhoudebian", "youtube.com/@touhoudebian"]
         ].map(([icon, label, url, value]) => `
           <div class="contact-row">
             <img class="contact-icon" src="./assets/img/${icon}.${["twitter", "bluesky"].includes(icon) ? "svg" : "png"}" alt="" width="128" height="128">

@@ -1384,6 +1384,7 @@ body[data-page] .hero-banner__veil {
 .language-box__menu { position: absolute; top: 100%; right: 0; width: 220px; max-width: calc(100vw - 24px); }
 .username { font-size: 1.8rem; }
 .project-card__name { overflow-wrap: anywhere; }
+.contact-icon[src$="/bluesky.svg"] { filter: invert(42%) sepia(98%) saturate(3610%) hue-rotate(193deg) brightness(102%) contrast(107%); }
 @media (max-width: 1180px) {
   .topbar { display: flex; flex-wrap: wrap; gap: 10px; }
   .topbar__left { gap: 8px; }
@@ -1399,4 +1400,21 @@ body[data-page] .hero-banner__veil {
   .language-box__menu { left: auto; right: 0; }
   .hero-banner__content { padding-top: 32px; }
   .username { font-size: 1.5rem; }
+}
+
+@media (hover: hover) and (pointer: fine) and (min-width: 600px), (min-width: 1100px) {
+  body[data-page="home"] .hero-banner__content {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 100svh;
+    padding-top: 140px;
+    padding-bottom: 64px;
+  }
+  body[data-page="home"] .hero-banner__spacer { display: none; }
+  body[data-page="home"] .profile-panel {
+    width: min(720px, 70%);
+    margin: 0;
+    flex: 0 0 auto;
+  }
 }
