@@ -96,16 +96,6 @@
       </div>`;
   }
 
-  function initProjects() {
-    $$(".project-card__toggle").forEach((button) => button.addEventListener("click", () => {
-      const card = button.closest(".project-card");
-      const open = card.classList.toggle("is-open");
-      button.setAttribute("aria-expanded", String(open));
-      $("#" + button.getAttribute("aria-controls")).setAttribute("aria-hidden", String(!open));
-      button.querySelector(".project-card__toggle-text").textContent = open ? "⌃" : "⌄";
-    }));
-  }
-
   function updateAboutUptime() {
     const start = new Date(2026, 5, 16);
     const now = new Date();
@@ -121,6 +111,5 @@
   initMenu("[data-language-box]", "[data-language-button]");
   initTheme();
   initProfile();
-  initProjects();
   updateAboutUptime();
 })();

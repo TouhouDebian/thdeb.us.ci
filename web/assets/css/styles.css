@@ -840,8 +840,9 @@ body[data-page] .hero-banner__veil {
 .contact-list {
   margin-top: 32px;
   display: grid;
-  gap: 16px;
-  padding-left: clamp(0px, 0.6vw, 10px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 16px;
+  padding-left: 0;
 }
 
 .contact-row {
