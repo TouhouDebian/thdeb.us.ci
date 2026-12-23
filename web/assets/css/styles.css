@@ -1386,7 +1386,6 @@ body[data-page] .hero-banner__veil {
 .username { font-size: 1.8rem; }
 .project-card__name { overflow-wrap: anywhere; }
 .contact-icon[src$="/bluesky.svg"] { filter: invert(42%) sepia(98%) saturate(3610%) hue-rotate(193deg) brightness(102%) contrast(107%); }
-.contact-icon[src$="/pixiv.svg"] { filter: invert(37%) sepia(99%) saturate(2343%) hue-rotate(178deg) brightness(94%) contrast(105%); }
 @media (max-width: 1180px) {
   .topbar { display: flex; flex-wrap: wrap; gap: 10px; }
   .topbar__left { gap: 8px; }
