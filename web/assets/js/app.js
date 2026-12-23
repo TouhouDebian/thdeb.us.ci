@@ -70,6 +70,12 @@
       </div>
       <div class="contact-list">
         <div class="contact-row">
+          <img class="contact-icon" src="./assets/img/favicon.svg" alt="" width="128" height="128">
+          <div class="contact-main"><span class="contact-platform">${text("Personal Blog", "个人博客")}</span>
+            <a class="link-line" href="https://blog.thdeb.us.ci" target="_blank" rel="noopener noreferrer">blog.thdeb.us.ci</a>
+          </div>
+        </div>
+        <div class="contact-row">
           <img class="contact-icon" src="./assets/img/gmail.png" alt="" width="128" height="128">
           <div class="contact-main"><span class="contact-platform">Gmail</span>
             <a class="link-line" href="mailto:touhoudebian@gmail.com">touhoudebian@gmail.com</a>
@@ -82,13 +88,14 @@
           </div>
         </div>
         ${[
+          ["pixiv", "Pixiv", "https://www.pixiv.net/users/117031053", "pixiv.net/users/117031053"],
           ["twitter", "X / Twitter", "https://x.com/touhoudebian", "x.com/touhoudebian"],
           ["bluesky", "Bluesky", "https://bsky.app/profile/touhoudebian.bsky.social", "touhoudebian.bsky.social"],
           ["bilibili", "Bilibili", "https://space.bilibili.com/513026513", "space.bilibili.com/513026513"],
           ["youtube", "YouTube", "https://www.youtube.com/@touhoudebian", "youtube.com/@touhoudebian"]
         ].map(([icon, label, url, value]) => `
           <div class="contact-row">
-            <img class="contact-icon" src="./assets/img/${icon}.${["twitter", "bluesky"].includes(icon) ? "svg" : "png"}" alt="" width="128" height="128">
+            <img class="contact-icon" src="./assets/img/${icon}.${["twitter", "bluesky", "pixiv"].includes(icon) ? "svg" : "png"}" alt="" width="128" height="128">
             <div class="contact-main"><span class="contact-platform">${label}</span>
               ${url ? `<a class="link-line" href="${url}" target="_blank" rel="noopener noreferrer">${value}</a>` : `<span class="green-text">${value}</span>`}
             </div>
