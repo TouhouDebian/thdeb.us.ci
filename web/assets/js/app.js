@@ -59,9 +59,12 @@
   function initProfile() {
     const host = $("[data-public-profile]");
     if (!host) return;
+    const today = new Date();
+    const isChristmas = today.getMonth() === 11 && today.getDate() >= 24 && today.getDate() <= 26;
+    const avatar = isChristmas ? "user-christmas.png" : "user.png";
     host.innerHTML = `
       <div class="profile-head">
-        <div class="avatar-ring"><img src="./assets/img/user.png" alt="THDeb"></div>
+        <div class="avatar-ring"><img src="./assets/img/${avatar}" alt="THDeb"></div>
         <div class="profile-copy">
           <h1 class="username">THDeb (TouhouDebian)</h1>
           <p class="lead">${text("Welcome to THDeb's project repository website.", "欢迎来到 THDeb 的项目仓库网站。")}</p>
